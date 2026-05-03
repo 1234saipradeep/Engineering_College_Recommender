@@ -9,6 +9,9 @@ Architecture:
 Run: streamlit run app.py
 """
 
+import torch
+torch.classes.__path__ = []  # fix: suppress Streamlit watcher crash on torch._classes
+
 import streamlit as st
 from dotenv import load_dotenv
 

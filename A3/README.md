@@ -4,6 +4,10 @@
 **Members:** Sai Pradeep (2025900013) · Amjad Shaik (2025900012)  
 **Course:** SMAI – Assignment 3 · IIIT Hyderabad
 
+**GitHub Repository:**
+- HTTPS: https://github.com/1234saipradeep/Engineering_College_Recommender.git
+- SSH: `git@github.com:1234saipradeep/Engineering_College_Recommender.git`
+
 ---
 
 ## Overview
@@ -50,6 +54,7 @@ Generated at runtime (cached):
   ```
   OPEN_AI_API_KEY=sk-...
   ```
+  > **Important:** The `.env` file included in this repository contains a placeholder/expired key. You **must** replace the value of `OPEN_AI_API_KEY` with your own valid OpenAI API key before running the app. Without a valid key, LLM justification generation will fail.
 
 ### 1. Create and activate the virtual environment
 

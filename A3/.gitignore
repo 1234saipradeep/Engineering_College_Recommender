@@ -1,3 +1,8 @@
 .env
-venv
+venv/
 __pycache__/
+*.pkl
+faiss_chunks_index.bin
+~$*.docx
+report.docx
+md_to_docx.py
